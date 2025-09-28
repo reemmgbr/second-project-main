@@ -6,6 +6,7 @@ import { ScrollSmoother } from "gsap/ScrollSmoother";
 import "./App.css";
 import Company from "./components/Company/Company";
 import WorkingProcess from "./components/WorkingProses/WorkingProses";
+import Service from "./components/Service/Service";
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
@@ -25,8 +26,7 @@ function App() {
         <div id="smooth-content">
           <Company />
           <WorkingProcess />
-          <WorkingProcess />
-          <WorkingProcess />
+          <Service/>
         </div>
       </div>
     </>
